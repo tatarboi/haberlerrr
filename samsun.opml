@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="1.0">
+  <head>
+    <title>Samsun Yerel RSS Kaynakları</title>
+  </head>
+  <body>
+    <outline text="Samsun Yerel" title="Samsun Yerel">
+      <outline type="rss" text="Samsun Gazetesi" title="Samsun Gazetesi" xmlUrl="https://www.samsungazetesi.com/rss"/>
+      <outline type="rss" text="Samsun Haber" title="Samsun Haber" xmlUrl="https://www.samsunhaber.com/rss"/>
+      <outline type="rss" text="Gazete Gerçek" title="Gazete Gerçek" xmlUrl="https://www.gazetegercek.com.tr/rss.xml"/>
+      <outline type="rss" text="Hedef Halk" title="Hedef Halk" xmlUrl="https://www.hedefhalk.com/rss.xml"/>
+      <outline type="rss" text="Denge Gazetesi" title="Denge Gazetesi" xmlUrl="https://www.dengegazetesi.com.tr/service/rss.php"/>
+      <outline type="rss" text="Samsun Canlı Haber" title="Samsun Canlı Haber" xmlUrl="https://www.samsuncanlihaber.com/rss"/>
+      <outline type="rss" text="Samsun Kent Haber" title="Samsun Kent Haber" xmlUrl="https://www.samsunkenthaber.com.tr/rss.xml"/>
+      <outline type="rss" text="Ekip Gazetesi" title="Ekip Gazetesi" xmlUrl="https://www.ekipgazetesi.com/rss.xml"/>
+    </outline>
+  </body>
+</opml>
